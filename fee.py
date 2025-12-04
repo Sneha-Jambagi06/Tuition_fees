@@ -10,5 +10,4 @@ else:
 total=balance+paid_amount
 print("Tuition_Fees:",tuition_fees)
 print("Paid_amount:",paid_amount)
-print("Balance:",balance)
 print("Total_fees:",total)
